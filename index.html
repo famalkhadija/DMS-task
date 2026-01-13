@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Donation Collection Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="container-fluid">
+      <div class="row">
+        <nav
+          class="vh-md-50 col-md-2 d-md-block sidebar collapse"
+          id="sidebarMenu"
+        >
+          <div class="d-flex justify-content-between align-items-center px-3">
+            <h5 class="text-white px-lg-3 px-xl-5 pb-5 fw-bold py-3">DMS</h5>
+            <button
+              class="btn btn-outline-primary d-md-none"
+              data-bs-toggle="collapse"
+              data-bs-target="#sidebarMenu"
+            >
+              ×
+            </button>
+          </div>
+          <li class="d-flex flex-column gap-4 gap-xl-5">
+            <a href="#dashboard" class="nav-link active">Dashboard</a>
+            <a href="#causes" class="nav-link">Donation Causes</a>
+            <a href="#contacts" class="nav-link">Needy Contacts</a>
+            <a href="#donors" class="nav-link">Donation Givers</a>
+            <a href="#" class="nav-link">Reports</a>
+            <a href="#footer" class="nav-link">About</a>
+            <a href="#footer" class="nav-link">Contact</a>
+          </li>
+        </nav>
+        <!-- Main Section -->
+         
+        <main class="col-md-10 ms-sm-auto px-md-4">
+  
+          <div class="d-flex justify-content-start gap-2 gap-sm-5 align-items-center py-3">
+            <button
+              class="btn btn-outline-primary d-md-none"
+              data-bs-toggle="collapse"
+              data-bs-target="#sidebarMenu"
+              href="#sidebarMenu"
+            >
+              ☰
+            </button>
+
+            <h4>Donation Information</h4>
+          </div>
+          <!-- donation info -->
+          <div class="row mb-4">
+            <div class="col-md-4">
+              <div class="card stat-card p-3">
+                <h6>Total Raised</h6>
+                <h4>PKR 1,250,000</h4>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card stat-card p-3">
+                <h6>Active Causes</h6>
+                <h4>6</h4>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card stat-card p-3">
+                <h6>Total Donors</h6>
+                <h4>40</h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Donation Causes -->
+          <section id="causes">
+            <div class="d-sm-flex justify-content-between align-items-center mb-2">
+              <h5>Donation Causes</h5>
+              <input
+                type="text"
+                class="form-control w-sm-25"
+                placeholder="Search causes"
+              />
+            </div>
+
+            <div class="row">
+              <div class="col-md-4">
+                <div class="card mb-4">
+                  <div class="card-body">
+                    <span class="badge badge-urgent mb-2">Urgent</span>
+                    <h5 class="card-title">Medical Surgery Fund</h5>
+                    <p class="card-text">
+                      Help a child undergo life-saving surgery.
+                    </p>
+                    <p><strong>Required:</strong> PKR 500,000</p>
+                    <p><strong>Collected:</strong> PKR 320,000</p>
+                    <div class="progress mb-2">
+                      <div class="progress-bar" style="width: 64%"></div>
+                    </div>
+                    <button
+                      class="btn-custom w-100"
+                      data-bs-toggle="modal"
+                      data-bs-target="#donationModal"
+                    >
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card mb-4">
+                  <div class="card-body">
+                    <span class="badge badge-urgent mb-2">Urgent</span>
+                    <h5 class="card-title">Education Support for Orphans</h5>
+                    <p class="card-text">
+                      Provide school fees to orphan children.
+                    </p>
+                    <p><strong>Required:</strong> PKR 200,000</p>
+                    <p><strong>Collected:</strong> PKR 150,000</p>
+                    <div class="progress mb-2">
+                      <div class="progress-bar" style="width: 75%"></div>
+                    </div>
+                    <button
+                      class="btn-custom w-100"
+                      data-bs-toggle="modal"
+                      data-bs-target="#donationModal"
+                    >
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card mb-4">
+                  <div class="card-body">
+                    <span class="badge badge-urgent mb-2">Urgent</span>
+                    <h5 class="card-title">Medical Surgery Fund</h5>
+                    <p class="card-text">
+                      Help a child undergo life-saving surgery.
+                    </p>
+                    <p><strong>Required:</strong> PKR 500,000</p>
+                    <p><strong>Collected:</strong> PKR 320,000</p>
+                    <div class="progress mb-2">
+                      <div class="progress-bar" style="width: 64%"></div>
+                    </div>
+                    <button
+                      class="btn-custom w-100"
+                      data-bs-toggle="modal"
+                      data-bs-target="#donationModal"
+                    >
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card mb-4">
+                  <div class="card-body">
+                    <span class="badge badge-urgent mb-2">Urgent</span>
+                    <h5 class="card-title">Education Support for Orphans</h5>
+                    <p class="card-text">
+                      Provide school fees to orphan children.
+                    </p>
+                    <p><strong>Required:</strong> PKR 200,000</p>
+                    <p><strong>Collected:</strong> PKR 150,000</p>
+                    <div class="progress mb-2">
+                      <div class="progress-bar" style="width: 75%"></div>
+                    </div>
+                    <button
+                      class="btn-custom w-100"
+                      data-bs-toggle="modal"
+                      data-bs-target="#donationModal"
+                    >
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card mb-4">
+                  <div class="card-body">
+                    <span class="badge badge-urgent mb-2">Urgent</span>
+                    <h5 class="card-title">Medical Surgery Fund</h5>
+                    <p class="card-text">
+                      Help a child undergo life-saving surgery.
+                    </p>
+                    <p><strong>Required:</strong> PKR 500,000</p>
+                    <p><strong>Collected:</strong> PKR 320,000</p>
+                    <div class="progress mb-2">
+                      <div class="progress-bar" style="width: 64%"></div>
+                    </div>
+                    <button
+                      class="btn-custom w-100"
+                      data-bs-toggle="modal"
+                      data-bs-target="#donationModal"
+                    >
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card mb-4">
+                  <div class="card-body">
+                    <span class="badge badge-urgent mb-2">Urgent</span>
+                    <h5 class="card-title">Education Support for Orphans</h5>
+                    <p class="card-text">
+                      Provide school fees to orphan children.
+                    </p>
+                    <p><strong>Required:</strong> PKR 200,000</p>
+                    <p><strong>Collected:</strong> PKR 150,000</p>
+                    <div class="progress mb-2">
+                      <div class="progress-bar" style="width: 75%"></div>
+                    </div>
+                    <button
+                      class="btn-custom w-100"
+                      data-bs-toggle="modal"
+                      data-bs-target="#donationModal"
+                    >
+                      View Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Donation Modal -->
+          <div class="modal fade" id="donationModal">
+            <div class="modal-dialog modal-lg">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Medical Surgery Fund</h5>
+                  <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                  <p>
+                    <strong>Description:</strong> Child requires urgent heart
+                    surgery.
+                  </p>
+                  <p><strong>Beneficiary:</strong> Ali Ch(Verified)</p>
+                  <p><strong>City:</strong> Lahore</p>
+                  <p><strong>Contact:</strong> 03XX-XXXXXXX</p>
+                  <p>
+                    <strong>Donation Method:</strong> Bank Transfer / JazzCash
+                  </p>
+                  <span class="badge bg-success">Verified</span>
+                  <span class="badge bg-danger">Urgent</span>
+                  <span class="badge bg-info">Medical</span>
+                </div>
+                <div class="modal-footer">
+                  <button class="btn btn-success">Donate Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- needy Contacts -->
+          <section id="contacts" class="mt-5">
+            <h5>Needy Contacts</h5>
+            <input
+              type="text"
+              class="form-control mb-2"
+              placeholder="Search contacts"
+            />
+            <div class="table-responsive">
+              <table class="table table-bordered table-striped">
+                <thead class="table-dark">
+                  <tr>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>City</th>
+                    <th>Contact</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Ali Ch</td>
+                    <td>Medical</td>
+                    <td>Lahore</td>
+                    <td>03XX-XXXXXXX</td>
+                    <td><span class="badge bg-success">Verified</span></td>
+                  </tr>
+                  <tr>
+                    <td>ABC</td>
+                    <td>Education</td>
+                    <td>Lahore</td>
+                    <td>03XX-XXXXXXX</td>
+                    <td><span class="badge bg-success">Verified</span></td>
+                  </tr>
+                  <tr>
+                    <td>XYZ</td>
+                    <td>Education</td>
+                    <td>Lahore</td>
+                    <td>03XX-XXXXXXX</td>
+                    <td><span class="badge bg-success">Verified</span></td>
+                  </tr>
+                  <tr>
+                    <td>ABC</td>
+                    <td>Medical</td>
+                    <td>Lahore</td>
+                    <td>03XX-XXXXXXX</td>
+                    <td><span class="badge bg-success">Verified</span></td>
+                  </tr>
+                  <tr>
+                    <td>ABC</td>
+                    <td>Medical</td>
+                    <td>Lahore</td>
+                    <td>03XX-XXXXXXX</td>
+                    <td><span class="badge bg-success">Verified</span></td>
+                  </tr>
+                  <tr>
+                    <td>ABC</td>
+                    <td>Medical</td>
+                    <td>Lahore</td>
+                    <td>03XX-XXXXXXX</td>
+                    <td><span class="badge bg-success">Verified</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Donors -->
+          <section id="donors" class="mt-5">
+            <h5>Recent Donors</h5>
+            <div class="table-responsive">
+              <table class="table table-hover">
+                <thead class="table-dark">
+                  <tr>
+                    <th>Donor</th>
+                    <th>Amount</th>
+                    <th>Type</th>
+                    <th>Date</th>
+                    <th>Message</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Anonymous</td>
+                    <td>PKR 10,000</td>
+                    <td>One-time</td>
+                    <td>9-Jan-2026</td>
+                    <td>Stay strong</td>
+                  </tr>
+                  <tr>
+                    <td>Anonymous</td>
+                    <td>PKR 10,000</td>
+                    <td>Monthly</td>
+                    <td>10-Jan-2026</td>
+                    <td>Stay strong</td>
+                  </tr>
+                  <tr>
+                    <td>Anonymous</td>
+                    <td>PKR 10,000</td>
+                    <td>Monthly</td>
+                    <td>11-Jan-2026</td>
+                    <td>Stay strong</td>
+                  </tr>
+                  <tr>
+                    <td>Anonymous</td>
+                    <td>PKR 10,000</td>
+                    <td>One-time</td>
+                    <td>12-Jan-2026</td>
+                    <td>Stay strong</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <!-- footer -->
+    <footer id="footer" class="p-4 text-center">
+      <div class="row">
+        <div class="col-md-4">
+          <h6>U Devs</h6>
+          <p>Building trust-based digital solutions</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Quick Links</h6>
+          <p>Dashboard | Causes | Contacts</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Contact</h6>
+          <p>Email: info@udevs.com<br />Phone: +92-XXX-XXXXXXX</p>
+        </div>
+      </div>
+      <hr />
+      <p>© 2026 U Devs. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const links = document.querySelectorAll(".sidebar .nav-link");
+
+      links.forEach((link) => {
+        link.addEventListener("click", () => {
+          links.forEach((l) => l.classList.remove("active"));
+          link.classList.add("active");
+        });
+      });
+    </script>
+  </body>
+</html>
